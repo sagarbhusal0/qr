@@ -9,6 +9,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-}
+  turbopack: {
+    root: undefined,
+  },
+};
 
-export default nextConfig
+export default nextConfig;
